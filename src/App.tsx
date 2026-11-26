@@ -4,7 +4,7 @@ import {themes, defaultThemeSlug} from './astryx-themes';
 
 function App() {
     return (
-        <Theme theme={themes[defaultThemeSlug]}>
+        <Theme theme={themes[defaultThemeSlug]} mode={"light"}>
             <AppRouter/>
         </Theme>
     )
